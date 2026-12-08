@@ -1,13 +1,14 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
-      xmlns:vac="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
+      xmlns:vite="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
       data-namespace-typo3-fluid="true">
 <f:layout name="Default"/>
 <f:section name="main">
-    <vac:asset.vite
+    <vite:asset
         manifest="EXT:bdp_template/Resources/Public/Build/.vite/manifest.json"
         entry="Resources/Private/Sources/Entry/InstagramBusiness.entry.js"
-        cssTagAttributes="{media: 'all' }"
-    />
+    >
+        <vite:asset.css media="all" />
+    </vite:asset>
     <div class="px-4 xl:px-8 py-8">
         <div class="ct-instagram swiper relative w-full">
             <div class="swiper-wrapper">

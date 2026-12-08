@@ -2,13 +2,14 @@
     data-namespace-typo3-fluid="true"
     xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
     xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
-    xmlns:vac="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
+    xmlns:vite="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
 >
-<vac:asset.vite
+<vite:asset
     manifest="EXT:bdp_template/Resources/Public/Build/.vite/manifest.json"
     entry="Resources/Private/Sources/Entry/Headerslider.entry.js"
-    cssTagAttributes="{media: 'all' }"
-/>
+>
+    <vite:asset.css media="all" />
+</vite:asset>
 <div id="item-{data.uid}" class="ct-headerslider swiper relative w-full aspect-192/97" {f:editMode(then: 'data-edit="true"')}">
     <div class="swiper-wrapper">
         <f:for each="{data.slides}" as="slide" iteration="sliderIterator">

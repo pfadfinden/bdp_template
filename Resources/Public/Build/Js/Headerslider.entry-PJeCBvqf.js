@@ -1,4 +1,4 @@
-import { m as f, c as Z, e as w, s as K, a as ee, b as W, d as te, S as ae, N as ne } from "./navigation-o8XjlGlo.js";
+import { m as f, c as Z, e as w, s as K, a as ee, b as W, d as te, S as ae, N as ne } from "./navigation-B3iOTebh.js";
 function H(e = "") {
   return `.${e.trim().replace(/([.:!+/()[\]#>~*^$|=,'"@{}\\])/g, "\\$1").replace(/ /g, ".")}`;
 }
@@ -64,7 +64,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     if (n === t - 1)
       return "previous";
   }
-  function x(t) {
+  function A(t) {
     const d = t.target.closest(H(r().bulletClass));
     if (!d)
       return;
@@ -90,13 +90,13 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       let E = 0, y = 0, I = 0;
       if (n.dynamicBullets) {
         h = ee(u[0], e.isHorizontal() ? "width" : "height");
-        const p = e.isHorizontal() ? "width" : "height";
-        d.forEach((v) => {
-          v.style[p] = `${(h ?? 0) * (n.dynamicMainBullets + 4)}px`;
+        const v = e.isHorizontal() ? "width" : "height";
+        d.forEach((p) => {
+          p.style[v] = `${(h ?? 0) * (n.dynamicMainBullets + 4)}px`;
         }), n.dynamicMainBullets > 1 && c !== void 0 && (k += i - (c || 0), k > n.dynamicMainBullets - 1 ? k = n.dynamicMainBullets - 1 : k < 0 && (k = 0)), E = Math.max(i - k, 0), y = E + (Math.min(u.length, n.dynamicMainBullets) - 1), I = (y + E) / 2;
       }
-      if (u.forEach((p) => {
-        const v = [
+      if (u.forEach((v) => {
+        const p = [
           "",
           "-next",
           "-next-next",
@@ -104,27 +104,27 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
           "-prev-prev",
           "-main"
         ].map((C) => `${n.bulletActiveClass}${C}`).flatMap((C) => typeof C == "string" && C.includes(" ") ? C.split(" ") : [C]);
-        p.classList.remove(...v);
+        v.classList.remove(...p);
       }), d.length > 1)
-        u.forEach((p) => {
-          const v = W(p);
-          v === i ? p.classList.add(...n.bulletActiveClass.split(" ")) : e.isElement && p.setAttribute("part", "bullet"), n.dynamicBullets && v !== void 0 && (v >= E && v <= y && p.classList.add(...`${n.bulletActiveClass}-main`.split(" ")), v === E && R(p, "prev"), v === y && R(p, "next"));
+        u.forEach((v) => {
+          const p = W(v);
+          p === i ? v.classList.add(...n.bulletActiveClass.split(" ")) : e.isElement && v.setAttribute("part", "bullet"), n.dynamicBullets && p !== void 0 && (p >= E && p <= y && v.classList.add(...`${n.bulletActiveClass}-main`.split(" ")), p === E && R(v, "prev"), p === y && R(v, "next"));
         });
       else {
-        const p = u[i];
-        if (p && p.classList.add(...n.bulletActiveClass.split(" ")), e.isElement && u.forEach((v, C) => {
-          v.setAttribute("part", C === i ? "bullet-active" : "bullet");
+        const v = u[i];
+        if (v && v.classList.add(...n.bulletActiveClass.split(" ")), e.isElement && u.forEach((p, C) => {
+          p.setAttribute("part", C === i ? "bullet-active" : "bullet");
         }), n.dynamicBullets) {
-          const v = u[E], C = u[y];
+          const p = u[E], C = u[y];
           for (let O = E; O <= y; O += 1)
             u[O] && u[O].classList.add(...`${n.bulletActiveClass}-main`.split(" "));
-          R(v, "prev"), R(C, "next");
+          R(p, "prev"), R(C, "next");
         }
       }
       if (n.dynamicBullets) {
-        const p = Math.min(u.length, n.dynamicMainBullets + 4), v = ((h ?? 0) * p - (h ?? 0)) / 2 - I * (h ?? 0), C = t ? "right" : "left", O = e.isHorizontal() ? C : "top";
-        u.forEach((V) => {
-          V.style[O] = `${v}px`;
+        const v = Math.min(u.length, n.dynamicMainBullets + 4), p = ((h ?? 0) * v - (h ?? 0)) / 2 - I * (h ?? 0), C = t ? "right" : "left", O = e.isHorizontal() ? C : "top";
+        u.forEach((_) => {
+          _.style[O] = `${p}px`;
         });
       }
     }
@@ -137,9 +137,9 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
         let y;
         n.progressbarOpposite ? y = e.isHorizontal() ? "vertical" : "horizontal" : y = e.isHorizontal() ? "horizontal" : "vertical";
         const I = (i + 1) / B;
-        let p = 1, v = 1;
-        y === "horizontal" ? p = I : v = I, u.querySelectorAll(H(n.progressbarFillClass)).forEach((C) => {
-          C.style.transform = `translate3d(0,0,0) scaleX(${p}) scaleY(${v})`, C.style.transitionDuration = `${e.params.speed}ms`;
+        let v = 1, p = 1;
+        y === "horizontal" ? v = I : p = I, u.querySelectorAll(H(n.progressbarFillClass)).forEach((C) => {
+          C.style.transform = `translate3d(0,0,0) scaleX(${v}) scaleY(${p})`, C.style.transitionDuration = `${e.params.speed}ms`;
         });
       }
       n.type === "custom" && n.renderCustom ? (K(u, n.renderCustom(e, i + 1, B)), E === 0 && m("paginationRender", u)) : (E === 0 && m("paginationRender", u), m("paginationUpdate", u)), e.params.watchOverflow && e.enabled && u.classList[e.isLocked ? "add" : "remove"](n.lockClass);
@@ -176,7 +176,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     Array.isArray(n) && n.length === 1 && (n = n[0]), Object.assign(e.pagination, {
       el: n
     }), f(n).forEach((i) => {
-      t.type === "bullets" && t.clickable && i.classList.add(...(t.clickableClass || "").split(" ")), i.classList.add(t.modifierClass + t.type), i.classList.add(e.isHorizontal() ? t.horizontalClass : t.verticalClass), t.type === "bullets" && t.dynamicBullets && (i.classList.add(`${t.modifierClass}${t.type}-dynamic`), k = 0, t.dynamicMainBullets < 1 && (t.dynamicMainBullets = 1)), t.type === "progressbar" && t.progressbarOpposite && i.classList.add(t.progressbarOppositeClass), t.clickable && i.addEventListener("click", x), e.enabled || i.classList.add(t.lockClass);
+      t.type === "bullets" && t.clickable && i.classList.add(...(t.clickableClass || "").split(" ")), i.classList.add(t.modifierClass + t.type), i.classList.add(e.isHorizontal() ? t.horizontalClass : t.verticalClass), t.type === "bullets" && t.dynamicBullets && (i.classList.add(`${t.modifierClass}${t.type}-dynamic`), k = 0, t.dynamicMainBullets < 1 && (t.dynamicMainBullets = 1)), t.type === "progressbar" && t.progressbarOpposite && i.classList.add(t.progressbarOppositeClass), t.clickable && i.addEventListener("click", A), e.enabled || i.classList.add(t.lockClass);
     });
   }
   function D() {
@@ -185,7 +185,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       return;
     const n = e.pagination.el;
     n && f(n).forEach((i) => {
-      i.classList.remove(t.hiddenClass), i.classList.remove(t.modifierClass + t.type), i.classList.remove(e.isHorizontal() ? t.horizontalClass : t.verticalClass), t.clickable && (i.classList.remove(...(t.clickableClass || "").split(" ")), i.removeEventListener("click", x));
+      i.classList.remove(t.hiddenClass), i.classList.remove(t.modifierClass + t.type), i.classList.remove(e.isHorizontal() ? t.horizontalClass : t.verticalClass), t.clickable && (i.classList.remove(...(t.clickableClass || "").split(" ")), i.removeEventListener("click", A));
     }), e.pagination.bullets && e.pagination.bullets.forEach((d) => d.classList.remove(...t.bulletActiveClass.split(" ")));
   }
   g("changeDirection", () => {
@@ -222,7 +222,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       m(T === !0 ? "paginationShow" : "paginationHide"), i.forEach((B) => B.classList.toggle(c.hiddenClass));
     }
   });
-  const _ = () => {
+  const V = () => {
     const t = r();
     e.el.classList.remove(t.paginationDisabledClass);
     const { el: n } = e.pagination;
@@ -234,7 +234,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     n && f(n).forEach((i) => i.classList.add(t.paginationDisabledClass)), D();
   };
   Object.assign(e.pagination, {
-    enable: _,
+    enable: V,
     disable: M,
     render: P,
     update: L,
@@ -281,7 +281,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       s.setAttribute("tabIndex", "0");
     });
   }
-  function x(a) {
+  function A(a) {
     f(a).forEach((s) => {
       s.setAttribute("tabIndex", "-1");
     });
@@ -306,7 +306,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       o.setAttribute("id", l);
     });
   }
-  function _(a, l) {
+  function V(a, l) {
     f(a).forEach((o) => {
       o.setAttribute("aria-live", l);
     });
@@ -327,8 +327,8 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     const l = r(), s = e.params.pagination, o = a.target;
     if (!(e.pagination && e.pagination.el && (o === e.pagination.el || e.pagination.el.contains(o)) && !o.matches(H(s?.bulletClass)))) {
       if (e.navigation && e.navigation.prevEl && e.navigation.nextEl) {
-        const A = f(e.navigation.prevEl);
-        f(e.navigation.nextEl).includes(o) && (e.isEnd && !e.params.loop || e.slideNext(), e.isEnd ? S(l.lastSlideMessage) : S(l.nextSlideMessage)), A.includes(o) && (e.isBeginning && !e.params.loop || e.slidePrev(), e.isBeginning ? S(l.firstSlideMessage) : S(l.prevSlideMessage));
+        const x = f(e.navigation.prevEl);
+        f(e.navigation.nextEl).includes(o) && (e.isEnd && !e.params.loop || e.slideNext(), e.isEnd ? S(l.lastSlideMessage) : S(l.nextSlideMessage)), x.includes(o) && (e.isBeginning && !e.params.loop || e.slidePrev(), e.isBeginning ? S(l.firstSlideMessage) : S(l.prevSlideMessage));
       }
       e.pagination && o.matches(H(s?.bulletClass)) && o.click();
     }
@@ -337,7 +337,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     if (e.params.loop || e.params.rewind || !e.navigation)
       return;
     const { nextEl: a, prevEl: l } = e.navigation;
-    l && (e.isBeginning ? (M(l), x(l)) : (t(l), N(l))), a && (e.isEnd ? (M(a), x(a)) : (t(a), N(a)));
+    l && (e.isBeginning ? (M(l), A(l)) : (t(l), N(l))), a && (e.isEnd ? (M(a), A(a)) : (t(a), N(a)));
   }
   function i() {
     return !!(e.pagination && e.pagination.bullets && e.pagination.bullets.length);
@@ -369,9 +369,9 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     k = (/* @__PURE__ */ new Date()).getTime();
   };
   let I = [];
-  const p = () => {
+  const v = () => {
     I.forEach((a) => a.removeAttribute("inert")), I = [];
-  }, v = (a) => {
+  }, p = (a) => {
     if (a.key !== "Tab" || !e.params.loop || e.destroyed)
       return;
     const s = a.target?.closest?.(`.${e.params.slideClass}, swiper-slide`);
@@ -380,10 +380,10 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     const o = parseInt(s.getAttribute("data-swiper-slide-index") || "", 10);
     if (Number.isNaN(o))
       return;
-    const A = Y(e) ? e.virtual.slides.length : e.slides.length;
-    (a.shiftKey ? o === 0 : o === A - 1) && (p(), e.slides.forEach((F) => {
+    const x = Y(e) ? e.virtual.slides.length : e.slides.length;
+    (a.shiftKey ? o === 0 : o === x - 1) && (v(), e.slides.forEach((F) => {
       F === s || F.hasAttribute("inert") || (F.setAttribute("inert", ""), I.push(F));
-    }), setTimeout(p, 0));
+    }), setTimeout(v, 0));
   }, C = (a) => {
     const l = r();
     if (e.a11y.clicked || !l.scrollOnFocus || (/* @__PURE__ */ new Date()).getTime() - k < 100)
@@ -392,22 +392,22 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     if (!o || !e.slides.includes(o))
       return;
     h = o;
-    const A = Y(e), G = (A ? parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10) : e.slides.indexOf(o)) === e.activeIndex, F = e.params.watchSlidesProgress && e.visibleSlides && e.visibleSlides.includes(o);
+    const x = Y(e), G = (x ? parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10) : e.slides.indexOf(o)) === e.activeIndex, F = e.params.watchSlidesProgress && e.visibleSlides && e.visibleSlides.includes(o);
     if (G || F)
       return;
     const q = a.sourceCapabilities;
     q && q.firesTouchEvents || (e.isHorizontal() ? e.el.scrollLeft = 0 : e.el.scrollTop = 0, requestAnimationFrame(() => {
-      b || (e.params.loop ? e.slideToLoop(e.getSlideIndexWhenGrid(parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10)), 0) : A ? e.slideTo(e.getSlideIndexWhenGrid(parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10)), 0) : e.slideTo(e.getSlideIndexWhenGrid(e.slides.indexOf(o)), 0), b = !1);
+      b || (e.params.loop ? e.slideToLoop(e.getSlideIndexWhenGrid(parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10)), 0) : x ? e.slideTo(e.getSlideIndexWhenGrid(parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10)), 0) : e.slideTo(e.getSlideIndexWhenGrid(e.slides.indexOf(o)), 0), b = !1);
     }));
   }, O = () => {
     const a = r();
     a.itemRoleDescriptionMessage && P(e.slides, a.itemRoleDescriptionMessage), a.slideRole && L(e.slides, a.slideRole);
     const l = e.slides.length, s = a.slideLabelMessage;
-    s && e.slides.forEach((o, A) => {
-      const G = e.params.loop ? parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10) : A, F = s.replace(/\{\{index\}\}/, String(G + 1)).replace(/\{\{slidesLength\}\}/, String(l));
+    s && e.slides.forEach((o, x) => {
+      const G = e.params.loop ? parseInt(o.getAttribute("data-swiper-slide-index") || "0", 10) : x, F = s.replace(/\{\{index\}\}/, String(G + 1)).replace(/\{\{slidesLength\}\}/, String(l));
       $(o, F);
     });
-  }, V = () => {
+  }, _ = () => {
     const a = r();
     m && e.el.append(m);
     const l = e.el;
@@ -415,25 +415,25 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     const s = e.wrapperEl, o = String(a.id || s.getAttribute("id") || `swiper-wrapper-${R(16)}`);
     if (D(s, o), a.wrapperLiveRegion) {
       const q = e.params.autoplay, U = e.params.autoplay && q?.enabled ? "off" : "polite";
-      _(s, U);
+      V(s, U);
     }
     O();
-    const A = e.navigation ? e.navigation : { nextEl: void 0, prevEl: void 0 }, G = f(A.nextEl), F = f(A.prevEl);
+    const x = e.navigation ? e.navigation : { nextEl: void 0, prevEl: void 0 }, G = f(x.nextEl), F = f(x.prevEl);
     G && G.forEach((q) => B(q, o, a.nextSlideMessage)), F && F.forEach((q) => B(q, o, a.prevSlideMessage)), c() && f(e.pagination.el).forEach((U) => {
       U.addEventListener("keydown", n);
-    }), document.addEventListener("visibilitychange", y), e.el.addEventListener("focus", C, !0), e.el.addEventListener("keydown", v, !0), e.el.addEventListener("pointerdown", u, !0), e.el.addEventListener("pointerup", E, !0);
+    }), document.addEventListener("visibilitychange", y), e.el.addEventListener("focus", C, !0), e.el.addEventListener("keydown", p, !0), e.el.addEventListener("pointerdown", u, !0), e.el.addEventListener("pointerup", E, !0);
   };
   function j() {
     m && m.remove();
     const a = e.navigation ? e.navigation : { nextEl: void 0, prevEl: void 0 }, l = f(a.nextEl), s = f(a.prevEl);
-    l && l.forEach((o) => o.removeEventListener("keydown", n)), s && s.forEach((o) => o.removeEventListener("keydown", n)), c() && f(e.pagination.el).forEach((A) => {
-      A.removeEventListener("keydown", n);
-    }), document.removeEventListener("visibilitychange", y), e.el && typeof e.el != "string" && (e.el.removeEventListener("focus", C, !0), e.el.removeEventListener("keydown", v, !0), e.el.removeEventListener("pointerdown", u, !0), e.el.removeEventListener("pointerup", E, !0)), p();
+    l && l.forEach((o) => o.removeEventListener("keydown", n)), s && s.forEach((o) => o.removeEventListener("keydown", n)), c() && f(e.pagination.el).forEach((x) => {
+      x.removeEventListener("keydown", n);
+    }), document.removeEventListener("visibilitychange", y), e.el && typeof e.el != "string" && (e.el.removeEventListener("focus", C, !0), e.el.removeEventListener("keydown", p, !0), e.el.removeEventListener("pointerdown", u, !0), e.el.removeEventListener("pointerup", E, !0)), v();
   }
   g("beforeInit", () => {
     m = te("span", r().notificationClass), m.setAttribute("aria-live", "assertive"), m.setAttribute("aria-atomic", "true");
   }), g("afterInit", () => {
-    r().enabled && V();
+    r().enabled && _();
   }), g("slidesLengthChange snapGridLengthChange slidesGridLengthChange", () => {
     r().enabled && O();
   }), g("fromEdge toEdge afterInit lock unlock", () => {
@@ -463,7 +463,7 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     return e.params.autoplay;
   }
   const k = typeof b.autoplay == "object" && b.autoplay && typeof b.autoplay.delay == "number" ? b.autoplay.delay : 3e3;
-  let r, S, R = k, N = k, x = 0, L = (/* @__PURE__ */ new Date()).getTime(), P = !1, $ = !1, D = !1, _, M = !1, t = !1;
+  let r, S, R = k, N = k, A = 0, L = (/* @__PURE__ */ new Date()).getTime(), P = !1, $ = !1, D = !1, V, M = !1, t = !1;
   function n(a) {
     if (!e || e.destroyed || !e.wrapperEl || a.target !== e.wrapperEl)
       return;
@@ -474,8 +474,8 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
   const d = () => {
     if (e.destroyed || !e.autoplay.running)
       return;
-    e.autoplay.paused ? P = !0 : P && (N = x, P = !1);
-    const a = e.autoplay.paused ? x : L + N - (/* @__PURE__ */ new Date()).getTime();
+    e.autoplay.paused ? P = !0 : P && (N = A, P = !1);
+    const a = e.autoplay.paused ? A : L + N - (/* @__PURE__ */ new Date()).getTime();
     e.autoplay.timeLeft = a, m("autoplayTimeLeft", a, a / R), S = requestAnimationFrame(() => {
       d();
     });
@@ -496,12 +496,12 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
       return 0;
     S !== void 0 && cancelAnimationFrame(S), d();
     let l = a;
-    typeof l > "u" && (l = c(), R = l, N = l), x = l;
+    typeof l > "u" && (l = c(), R = l, N = l), A = l;
     const s = e.params.speed, o = () => {
       if (!e || e.destroyed)
         return;
-      const A = h();
-      A.reverseDirection ? !e.isBeginning || e.params.loop || e.params.rewind ? (e.slidePrev(s, !0, !0), m("autoplay")) : A.stopOnLastSlide || (e.slideTo(e.slides.length - 1, s, !0, !0), m("autoplay")) : !e.isEnd || e.params.loop || e.params.rewind ? (e.slideNext(s, !0, !0), m("autoplay")) : A.stopOnLastSlide || (e.slideTo(0, s, !0, !0), m("autoplay")), e.params.cssMode && (L = (/* @__PURE__ */ new Date()).getTime(), requestAnimationFrame(() => {
+      const x = h();
+      x.reverseDirection ? !e.isBeginning || e.params.loop || e.params.rewind ? (e.slidePrev(s, !0, !0), m("autoplay")) : x.stopOnLastSlide || (e.slideTo(e.slides.length - 1, s, !0, !0), m("autoplay")) : !e.isEnd || e.params.loop || e.params.rewind ? (e.slideNext(s, !0, !0), m("autoplay")) : x.stopOnLastSlide || (e.slideTo(0, s, !0, !0), m("autoplay")), e.params.cssMode && (L = (/* @__PURE__ */ new Date()).getTime(), requestAnimationFrame(() => {
         T();
       }));
     };
@@ -510,37 +510,37 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
     }, l)) : requestAnimationFrame(() => {
       o();
     }), l;
-  }, B = () => e.destroyed ? !1 : (L = (/* @__PURE__ */ new Date()).getTime(), e.autoplay.running = !0, T(), m("autoplayStart"), !0), u = () => e.destroyed ? !1 : (e.autoplay.running = !1, r !== void 0 && clearTimeout(r), S !== void 0 && cancelAnimationFrame(S), m("autoplayStop"), !0), E = (a, l) => {
+  }, B = () => e.destroyed ? !1 : (L = (/* @__PURE__ */ new Date()).getTime(), e.autoplay.running = !0, T(), m("autoplayStart"), !0), u = () => e.destroyed ? !1 : (e.autoplay.running = !1, r !== void 0 && clearTimeout(r), S !== void 0 && cancelAnimationFrame(S), m("autoplayStop"), !0), E = (a, l, s) => {
     if (e.destroyed || !e.autoplay.running)
       return;
     r !== void 0 && clearTimeout(r), a || (M = !0);
-    const s = () => {
-      m("autoplayPause"), h().waitForTransition ? e.wrapperEl.addEventListener("transitionend", n) : y();
+    const o = () => {
+      m("autoplayPause"), h().waitForTransition && !s ? e.wrapperEl.addEventListener("transitionend", n) : y();
     };
     if (e.autoplay.paused = !0, l) {
-      s();
+      o();
       return;
     }
-    x = (x || h().delay) - ((/* @__PURE__ */ new Date()).getTime() - L), !(e.isEnd && x < 0 && !e.params.loop) && (x < 0 && (x = 0), s());
+    A = (A || h().delay) - ((/* @__PURE__ */ new Date()).getTime() - L), !(e.isEnd && A < 0 && !e.params.loop) && (A < 0 && (A = 0), o());
   }, y = () => {
-    e.isEnd && x < 0 && !e.params.loop || e.destroyed || !e.autoplay.running || (L = (/* @__PURE__ */ new Date()).getTime(), M ? (M = !1, T(x)) : T(), e.autoplay.paused = !1, m("autoplayResume"));
+    e.isEnd && A < 0 && !e.params.loop || e.destroyed || !e.autoplay.running || (L = (/* @__PURE__ */ new Date()).getTime(), M ? (M = !1, T(A)) : T(), e.autoplay.paused = !1, m("autoplayResume"));
   }, I = () => {
     e.destroyed || !e.autoplay.running || (document.visibilityState === "hidden" && (M = !0, E(!0)), document.visibilityState === "visible" && y());
-  }, p = (a) => {
-    a.pointerType === "mouse" && (M = !0, t = !0, !(e.animating || e.autoplay.paused) && E(!0));
   }, v = (a) => {
+    a.pointerType === "mouse" && (M = !0, t = !0, !(e.animating || e.autoplay.paused) && E(!0));
+  }, p = (a) => {
     a.pointerType === "mouse" && (t = !1, e.autoplay.paused && y());
   }, C = () => {
-    h().pauseOnMouseEnter && (e.el.addEventListener("pointerenter", p), e.el.addEventListener("pointerleave", v));
+    h().pauseOnMouseEnter && (e.el.addEventListener("pointerenter", v), e.el.addEventListener("pointerleave", p));
   }, O = () => {
-    e.el && typeof e.el != "string" && (e.el.removeEventListener("pointerenter", p), e.el.removeEventListener("pointerleave", v));
-  }, V = () => {
+    e.el && typeof e.el != "string" && (e.el.removeEventListener("pointerenter", v), e.el.removeEventListener("pointerleave", p));
+  }, _ = () => {
     document.addEventListener("visibilitychange", I);
   }, j = () => {
     document.removeEventListener("visibilitychange", I);
   };
   g("init", () => {
-    h().enabled && (C(), V(), B());
+    h().enabled && (C(), _(), B());
   }), g("destroy", () => {
     O(), j(), e.autoplay.running && u();
   }), g("_freeModeStaticRelease", () => {
@@ -548,27 +548,27 @@ const le = (e) => !!e.virtual && !!e.params.virtual?.enabled, ie = (e) => !!e.pa
   }), g("_freeModeNoMomentumRelease", () => {
     h().disableOnInteraction ? u() : E(!0, !0);
   }), g("beforeTransitionStart", (a, l, s) => {
-    e.destroyed || !e.autoplay.running || (s || !h().disableOnInteraction ? E(!0, !0) : u());
+    e.destroyed || !e.autoplay.running || (s || !h().disableOnInteraction ? E(!0, !0, l === 0) : u());
   }), g("sliderFirstMove", () => {
     if (!(e.destroyed || !e.autoplay.running)) {
       if (h().disableOnInteraction) {
         u();
         return;
       }
-      $ = !0, D = !1, M = !1, _ = setTimeout(() => {
+      $ = !0, D = !1, M = !1, V = setTimeout(() => {
         M = !0, D = !0, E(!0);
       }, 200);
     }
   }), g("touchEnd", () => {
     if (!(e.destroyed || !e.autoplay.running || !$)) {
-      if (_ !== void 0 && clearTimeout(_), r !== void 0 && clearTimeout(r), h().disableOnInteraction) {
+      if (V !== void 0 && clearTimeout(V), r !== void 0 && clearTimeout(r), h().disableOnInteraction) {
         D = !1, $ = !1;
         return;
       }
       D && e.params.cssMode && y(), D = !1, $ = !1;
     }
   }), g("slideChange", () => {
-    e.destroyed || !e.autoplay.running || e.autoplay.paused && (x = c(), R = c());
+    e.destroyed || !e.autoplay.running || e.autoplay.paused && (A = c(), R = c());
   }), Object.assign(e.autoplay, {
     start: B,
     stop: u,

@@ -10,7 +10,7 @@
             <ul class="hidden md:block">
                 <f:for each="{metaleftnavigation}" as="metaItem">
                     <li>
-                        <a href="{metaItem.link}" target="{metaItem.target}" class="hover:bg-kluft focus-visible:bg-kluft block h-7.5 px-2 uppercase duration-150 ease-in-out hover:text-white focus-visible:text-white focus-visible:outline-yellow-500 focus-visible:outline-solid" title="{metaItem.title}">
+                        <a href="{metaItem.link}" target="{metaItem.target}" class="hover:bg-kluft focus-visible:bg-kluft block h-7.5 px-2 uppercase duration-150 ease-in-out hover:text-white focus-visible:text-white focus-visible:outline-yellow-500 focus-visible:outline-solid focus-visible:-outline-offset-2" title="{metaItem.title}">
                             {metaItem.title}
                         </a>
                     </li>
@@ -60,7 +60,7 @@
     >
         <f:if condition="{settings.page.infotype} !== 'bund' && {settings.page.logo} !== '' && {settings.page.logolabel} !== ''">
             <f:then>
-                <f:link.page pageUid="{site.rootPageId}" class="focus-visible:outline-kluft z-1 mr-0 block h-20 flex-none py-3 focus-visible:outline-solid lg:mr-6 dark:focus-visible:outline-white">
+                <f:link.page pageUid="{site.rootPageId}" class="focus-visible:outline-kluft z-1 mr-0 block h-20 flex-none py-3 focus-visible:outline-solid focus-visible:-outline-offset-2 lg:mr-6 dark:focus-visible:outline-white">
                     <bdp:inlineSvg
                         src="{settings.page.logo}"
                         aria-label="{settings.page.logolabel}"
@@ -70,7 +70,7 @@
                 </f:link.page>
             </f:then>
             <f:else>
-                <f:link.page pageUid="{site.rootPageId}" class="focus-visible:outline-kluft z-1 mr-0 block h-20 w-52 flex-none py-3 focus-visible:outline-solid lg:mr-6 dark:focus-visible:outline-white">
+                <f:link.page pageUid="{site.rootPageId}" class="focus-visible:outline-kluft z-1 mr-0 block h-20 w-52 flex-none py-3 focus-visible:outline-solid focus-visible:-outline-offset-2 lg:mr-6 dark:focus-visible:outline-white">
                     <bdp:inlineSvg
                         src="EXT:bdp_template/Resources/Public/Images/brand/bundeszeichen_inline.svg"
                         aria-label="Logo des Bund der Pfadfinder*innen e.V."
@@ -89,7 +89,7 @@
                         <f:if condition="!{mainnavigationItem.children} && {mainnavigationItem.data.doktype} != 1775308392">
                             <f:then>
                                 <li class="group/navitem relative block">
-                                    <a href="{mainnavigationItem.link}" target="{mainnavigationItem.target}" class="z-1 whitespace-nowrap hover:text-kluft focus-visible:text-kluft focus-visible:outline-kluft focus-visible:outline-solid lg:relative lg:block lg:h-20 lg:px-3 lg:leading-20 lg:duration-150 lg:ease-in-out xl:px-6 2xl:px-8 dark:hover:text-yellow-light dark:focus-visible:text-yellow-light dark:focus-visible:outline-white{f:if(condition: '{mainnavigationItem.current} && {mainnavigationItem.active}', then:' font-semibold')}"{f:if(condition: mainnavigationItem.current, then:' aria-current="page"')}>
+                                    <a href="{mainnavigationItem.link}" target="{mainnavigationItem.target}" class="z-1 whitespace-nowrap hover:text-kohte focus-visible:text-kohte focus-visible:outline-kluft focus-visible:outline-solid lg:relative lg:block lg:h-20 lg:px-3 lg:leading-20 lg:duration-150 lg:ease-in-out xl:px-6 2xl:px-8 dark:hover:text-yellow-light dark:focus-visible:text-yellow-light dark:focus-visible:outline-white{f:if(condition: '{mainnavigationItem.current} && {mainnavigationItem.active}', then:' font-semibold')}"{f:if(condition: mainnavigationItem.current, then:' aria-current="page"')}>
                                         {mainnavigationItem.title}
                                     </a>
                                 </li>
@@ -98,7 +98,7 @@
                                 <li class="group/navitem relative block">
                                     <button
                                         id="bdp-m-b-{mainnavigationItem.data.uid}"
-                                        class="group/navbutton peer/navbutton z-1 cursor-pointer bg-white whitespace-nowrap text-blue-500 hover:text-kluft focus-visible:text-kluft focus-visible:outline-kluft focus-visible:outline-solid enabled:text-blue-500 enabled:hover:text-kluft enabled:active:text-kluft lg:relative lg:block lg:h-20 lg:px-3 lg:leading-20 lg:duration-150 lg:ease-in-out xl:px-6 2xl:px-8 dark:bg-kohte dark:text-white dark:hover:text-yellow-light dark:focus-visible:text-yellow-light dark:focus-visible:outline-white dark:enabled:text-white dark:enabled:hover:text-yellow-light dark:enabled:active:text-yellow-light"
+                                        class="group/navbutton peer/navbutton z-1 cursor-pointer bg-white whitespace-nowrap text-blue-500 hover:text-kohte focus-visible:text-kohte focus-visible:outline-kluft focus-visible:outline-solid focus-visible:-outline-offset-2 enabled:text-blue-500 enabled:hover:text-kohte enabled:active:text-kohte enabled:focus-visible:text-kohte lg:relative lg:block lg:h-20 lg:px-3 lg:leading-20 lg:duration-150 lg:ease-in-out xl:px-6 2xl:px-8 dark:bg-kohte dark:text-white dark:hover:text-yellow-light dark:focus-visible:text-yellow-light dark:focus-visible:outline-white dark:enabled:text-white dark:enabled:hover:text-yellow-light dark:enabled:active:text-yellow-light dark:enabled:focus-visible:text-yellow-light"
                                         data-tid="{mainnavigationItem.data.uid}" aria-expanded="false" aria-controls="bdp-m-s-{mainnavigationItem.data.uid}">
                                         {mainnavigationItem.title}
                                         <span class="hidden overflow-hidden text-yellow-500 group-hover/navbutton:text-yellow-500 group-focus-visible/navbutton:text-yellow-500 lg:absolute lg:right-3 lg:bottom-5 lg:left-3 lg:duration-150 lg:ease-in-out group-hover/navbutton:lg:block group-focus-visible/navbutton:lg:block xl:right-6 xl:left-6 2xl:right-8 2xl:left-8 dark:text-yellow-light dark:group-hover/navbutton:text-yellow-light dark:group-focus-visible/navbutton:text-yellow-light" aria-hidden="true">
@@ -112,11 +112,11 @@
                                     >
                                         <f:for each="{mainnavigationItem.children}" as="child">
                                             <li class="first:pt-3 last:pb-1.5 lg:relative lg:block 2xl:last:pb-5.5">
-                                                <a href="{child.link}" target="{child.target}" class="group/drowpdownitem whitespace-nowrap lg:relative lg:block lg:min-w-32 lg:px-4 lg:py-2.5 lg:leading-none lg:hover:text-kluft lg:hover:duration-200 lg:hover:ease-linear lg:focus:text-black lg:focus:text-kluft lg:focus:duration-200 lg:focus:ease-linear lg:focus-visible:outline-kluft lg:focus-visible:outline-solid xl:px-6 2xl:px-8 dark:hover:text-yellow-light dark:focus:text-yellow-light dark:lg:focus-visible:outline-white"{f:if(condition: child.current, then:' aria-current="page"')}>
+                                                <a href="{child.link}" target="{child.target}" class="group/drowpdownitem whitespace-nowrap lg:relative lg:block lg:min-w-32 lg:px-4 lg:py-2.5 lg:leading-none lg:hover:text-kohte lg:hover:duration-200 lg:hover:ease-linear lg:focus:text-black lg:focus:text-kohte lg:focus:duration-200 lg:focus:ease-linear lg:focus-visible:outline-kluft lg:focus-visible:outline-solid xl:px-6 2xl:px-8 dark:hover:text-yellow-light dark:focus:text-yellow-light dark:lg:focus-visible:outline-white"{f:if(condition: child.current, then:' aria-current="page"')}>
                                                     <span class="block">{child.title}</span>
                                                     <f:if condition="{child.data.subtitle}">
                                                         <f:then>
-                                                             <span class="mt-1 block text-base font-normal text-blue-light group-hover/drowpdownitem:text-blue-500 group-focus/drowpdownitem:text-blue-500 dark:group-hover/drowpdownitem:text-yellow-light dark:group-focus/drowpdownitem:text-yellow-light">
+                                                             <span class="mt-1 block text-base font-normal text-blue-500 dark:text-white group-hover/drowpdownitem:text-kohte group-focus/drowpdownitem:text-kohte dark:group-hover/drowpdownitem:text-yellow-light dark:group-focus/drowpdownitem:text-yellow-light">
                                                                 {child.data.subtitle}
                                                             </span>
                                                         </f:then>

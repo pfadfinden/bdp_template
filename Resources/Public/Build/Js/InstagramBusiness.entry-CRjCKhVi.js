@@ -1,4 +1,4 @@
-import { S as e, N as t } from "./navigation-o8XjlGlo.js";
+import { S as e, N as t } from "./navigation-B3iOTebh.js";
 new e(".ct-instagram", {
   // configure Swiper to use modules
   modules: [t],
