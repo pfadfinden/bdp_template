@@ -83,10 +83,10 @@
         </div>
     </section>
     <section
-        class="2x:aspect-1760/380 relative z-2 h-auto w-full bg-blue-500 mask-[url(Images/clips/footer.svg)] mask-size-[100%_auto] mask-top-left mask-no-repeat text-yellow-500 {marginMask} lg:aspect-1760/464 xl:aspect-1760/380 dark:bg-black dark:text-white"
+        class="2x:aspect-1760/380 relative z-2 pointer-events-none h-auto w-full bg-blue-500 mask-[url(Images/clips/footer.svg)] mask-size-[100%_auto] mask-top-left mask-no-repeat text-yellow-500 {marginMask} lg:aspect-1760/464 xl:aspect-1760/380 dark:bg-black dark:text-white"
     >
         <div class="3xl:px-25 relative mx-auto w-full px-3 md:px-5 lg:px-10 xl:px-20 pt-14 md:pt-18 lg:pt-30">
-            <nav aria-label="Footer">
+            <nav aria-label="Footer" class="pointer-events-auto">
                 <ul class="text-lg font-bold">
                     <f:for each="{footernavigation}" as="footernavtigationItem">
                         <li class="{f:if(condition: footernavtigationItem.active, then:'active')}">
@@ -100,7 +100,7 @@
                     </f:for>
                 </ul>
             </nav>
-            <div class="mt-6 pb-4 text-sm font-semibold lg:mt-10 lg:text-sm xl:mt-16">
+            <div class="pointer-events-auto mt-6 pb-4 text-sm font-semibold lg:mt-10 lg:text-sm xl:mt-16">
                 <f:if condition="{settings.page.infotype} === 'bund'">
                     <f:then>
                         Mitglied im
