@@ -2,19 +2,19 @@
   "name": "@pfadfinden/bdp_template",
   "main": "vite.config.js",
   "type": "module",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.26.0",
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "accordion-js": "^3.4.1",
     "micromodal": "^0.7.0",
     "mmenu-js": "^9.3.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "swiper": "^14.4.0",
-    "tailwindcss": "^4.3.3",
-    "vite": "^7.3.6",
+    "swiper": "^14.5.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.3.8",
     "vite-plugin-compression2": "^2.5.4",
-    "vite-plugin-typo3": "^3.0.0"
+    "vite-plugin-typo3": "^3.1.0"
   },
   "scripts": {
     "dev": "vite serve",

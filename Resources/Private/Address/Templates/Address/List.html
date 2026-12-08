@@ -2,16 +2,17 @@
     data-namespace-typo3-fluid="true"
     xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
     xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
-    xmlns:vac="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
+    xmlns:vite="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
 >
 <f:layout name="Default"/>
 
 <f:section name="main">
-    <vac:asset.vite
+    <vite:asset
         manifest="EXT:bdp_template/Resources/Public/Build/.vite/manifest.json"
         entry="Resources/Private/Sources/Entry/AddressList.entry.js"
-        cssTagAttributes="{media: 'all' }"
-    />
+    >
+        <vite:asset.css media="all" />
+    </vite:asset>
     <div class="ct-address">
         <f:render section="displayMode_{settings.displayMode}" arguments="{_all}" />
     </div>
