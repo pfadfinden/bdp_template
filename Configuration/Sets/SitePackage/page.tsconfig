@@ -20,8 +20,25 @@ TCEFORM {
                 2 = Blue Background
                 3 = Red Background
             }
+            addItems {
+                4 = White Background (Transparent)
+            }
             types {
-                # Change possible layouts for menu,textpic, etc.
+                pfadfinden_headearslider {
+                    disabled = 1
+                }
+                pfadfinden_headerblock {
+                    disabled = 1
+                }
+                pfadfinden_textmask {
+                    removeItems = 4
+                }
+                pfadfinden_textimagesmask {
+                    removeItems = 4
+                }
+                pfadfinden_quoteimagetextmask {
+                    removeItems = 4
+                }
                 gridelements_pi1 {
                     # Umbenennen
                     altLabels {
@@ -30,6 +47,7 @@ TCEFORM {
                         2 = Blue Background
                         3 = Red Background
                     }
+                    removeItems = 4
                 }
             }
 
