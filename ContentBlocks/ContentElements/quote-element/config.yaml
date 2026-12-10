@@ -1,0 +1,11 @@
+name: pfadfinden/quote-element
+typeName: pfadfinden_quoteelement
+group: default
+prefixFields: true
+prefixType: vendor
+fields:
+  - identifier: Pfadfinden/Quote
+    type: Basic
+basics:
+  - TYPO3/Appearance
+  - TYPO3/Links

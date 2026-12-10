@@ -4,11 +4,13 @@ prefixType: vendor
 fields:
   - identifier: quote
     type: Textarea
+    label: "Quote"
     required: true
     enableRichtext: false
     eval: trim
     rows: 5
   - identifier: quote_author
+    label: "Quote Author"
     type: Text
     required: true
     eval: trim
