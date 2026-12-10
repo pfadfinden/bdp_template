@@ -1,0 +1,9 @@
+// use default/general ContainerProcessor
+tt_content.mt1x4-1x8Column < lib.contentElement
+tt_content.mt1x4-1x8Column {
+    templateName = mt1x4-1x8Column
+    templateRootPaths.10 = EXT:bdp_template/Resources/Private/Container/Templates
+    dataProcessing {
+        200 = B13\Container\DataProcessing\ContentAreaProcessor
+    }
+}
