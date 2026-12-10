@@ -1,0 +1,14 @@
+name: pfadfinden/text-block
+typeName: pfadfinden_textblock
+group: default
+prefixFields: true
+prefixType: vendor
+fields:
+  - identifier: TYPO3/Header
+    type: Basic
+  - identifier: bodytext
+    useExistingField: true
+    enableRichtext: true
+basics:
+  - TYPO3/Appearance
+  - TYPO3/Links

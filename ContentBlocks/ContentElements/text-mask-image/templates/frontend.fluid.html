@@ -24,6 +24,7 @@
     <f:case value="1"> bg-yellow-500 text-blue-500 dark:bg-black dark:text-white</f:case>
     <f:case value="2"> bg-blue-500 text-yellow-500 dark:bg-black dark:text-white</f:case>
     <f:case value="3"> bg-red-500 text-white dark:bg-kohte dark:text-white</f:case>
+    <f:case value="4"></f:case>
     <f:defaultCase> bg-yellow-500 text-blue-500 dark:bg-black dark:text-white</f:defaultCase>
 </f:switch></f:variable>
 <f:variable name="mask"><f:switch expression="{data.mask}">
@@ -49,7 +50,7 @@
     <f:defaultCase></f:defaultCase>
 </f:switch></f:variable>
 
-<div id="c-{data.uid}" class="relative {spaceBefore}{spaceAfter}">
+<div id="c-{data.uid}" class="relative{spaceBefore}{spaceAfter}">
     <div class="relative grid grid-cols-12 gap-4 min-h-[500px] xl:min-h-[560px] {layout}">
         <div class="col-span-12 sm:col-span-6 md:col-span-4 gap-4 z-2 3xl:pl-25 relative mx-auto w-full px-3 md:pl-5 lg:pl-10 xl:pl-20 pt-4 pb-6 lg:pt-14 xl:pt-18">
             <f:variable name="header" value="{data -> f:render.text(field: 'header')}" />
