@@ -1,0 +1,45 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
+    xmlns:bdp="http://typo3.org/ns/Pfadfinden/BdpTemplate/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+
+<f:layout name="Preview"/>
+
+<f:section name="Header">
+</f:section>
+
+<f:section name="Content">
+    <f:variable name="layout"><f:switch expression="{data.layout}">
+        <f:case value="1"> bg-yellow-500 text-blue-500</f:case>
+        <f:case value="2"> bg-blue-500 text-yellow-500</f:case>
+        <f:case value="3"> bg-red-500 text-white</f:case>
+        <f:case value="4"></f:case>
+        <f:defaultCase></f:defaultCase>
+    </f:switch></f:variable>
+    <f:variable name="icon"><f:switch expression="{data.icon}">
+        <f:case value="kohte">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/kohte.svg</f:case>
+        <f:case value="feuer">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/feuer.svg</f:case>
+        <f:case value="halstuch">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/halstuch.svg</f:case>
+        <f:case value="wald">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/wald.svg</f:case>
+        <f:case value="kompass">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/kompass.svg</f:case>
+        <f:case value="karte">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/karte.svg</f:case>
+        <f:case value="rucksack">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/rucksack.svg</f:case>
+        <f:case value="affe">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/affe.svg</f:case>
+        <f:case value="lampe">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/lampe.svg</f:case>
+        <f:case value="koschi">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/koschi.svg</f:case>
+        <f:case value="kessel">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/kessel.svg</f:case>
+        <f:case value="flasche">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/flasche.svg</f:case>
+        <f:case value="feuerkreis">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/feuerkreis.svg</f:case>
+        <f:case value="blatt">EXT:bdp_template/Resources/Public/Icons/pfadfinden/pfadi_elemente/blatt.svg</f:case>
+        <f:defaultCase></f:defaultCase>
+    </f:switch></f:variable>
+    <div class="{icon-color-class}">
+        <cb:link.editRecord uid="{data.uid}" table="{data.mainType}">
+            <bdp:inlineSvg src="{icon}" class="h-25" width="128" height="128" aria-hidden="true" />
+        </cb:link.editRecord>
+    </div>
+</f:section>
+
+</html>

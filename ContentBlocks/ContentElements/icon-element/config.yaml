@@ -1,0 +1,9 @@
+name: pfadfinden/icon-element
+typeName: pfadfinden_iconelement
+group: default
+prefixFields: true
+prefixType: vendor
+basics:
+  - Pfadfinden/Icon
+  - TYPO3/Appearance
+  - TYPO3/Links
